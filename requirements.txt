@@ -1,0 +1,16 @@
+# Core Agent Framework
+langchain==0.3.13
+langchain-google-vertexai==2.0.11
+langchain-community==0.3.13
+
+# Data Ingestion
+firecrawl-py==4.3.6
+requests==2.32.3
+
+# Observability
+langfuse==2.59.2
+
+# Utilities
+python-dotenv==1.0.1
+pydantic>=2.7.4,<2.10
+pydantic-settings==2.7.1

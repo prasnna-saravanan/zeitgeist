@@ -1,0 +1,110 @@
+{
+  "project": "LangChain Deep Dive Article",
+  "goal": "Write a super informative technical post about LangChain internals - similar in depth to the PostgreSQL VACUUM post but with AI/LLM focus",
+  "article_type": "Deep technical explainer",
+  
+  "user_context": {
+    "name": "Technical Founder",
+    "core_topics": [
+      "LangChain internals",
+      "AI agents architecture",
+      "LLM applications",
+      "Developer tools",
+      "Open source infrastructure",
+      "Engineering best practices"
+    ],
+    "voice_characteristics": [
+      "Technical but accessible",
+      "First-principles thinking",
+      "Production-focused",
+      "Practical examples over theory",
+      "Focus on real-world pain points"
+    ]
+  },
+  
+  "research_sources": {
+    "hacker_news": {
+      "search_terms": [
+        "LangChain",
+        "LCEL",
+        "LangChain agents",
+        "LLM frameworks",
+        "AI agent architecture"
+      ]
+    },
+    "reddit": {
+      "subreddits": [
+        "r/LangChain",
+        "r/MachineLearning",
+        "r/programming",
+        "r/artificial"
+      ],
+      "keywords": [
+        "LangChain",
+        "LCEL",
+        "agent framework",
+        "LLM production"
+      ]
+    }
+  },
+  
+  "output_format": {
+    "total_ideas": 5
+  },
+  
+  "constraints": {
+    "max_ideas_generated": 10,
+    "refined_ideas_count": 5
+  },
+  
+  "content_style": {
+    "approach": "First-principles explanation of how LangChain works under the hood",
+    "tone": "Technical but accessible, practical focus",
+    "depth": "Production-grade understanding - not just API usage",
+    "examples": "Real-world code examples and architecture diagrams"
+  },
+  
+  "target_topics": [
+    "LangChain architecture fundamentals",
+    "How chains are constructed and executed",
+    "Memory management and state handling",
+    "LCEL (LangChain Expression Language) internals",
+    "Agent execution flow and tool calling",
+    "Prompt templating and variable injection",
+    "Retrieval chains and vector store integration",
+    "Streaming and callback mechanisms",
+    "Performance considerations and optimization patterns"
+  ],
+  
+  "article_structure": {
+    "introduction": "Hook readers with a common LangChain confusion/pain point",
+    "fundamentals": "Explain core concepts from first principles",
+    "deep_dive": "Walk through actual implementation details with code",
+    "practical_examples": "Real-world use cases and patterns",
+    "gotchas": "Common pitfalls and how to avoid them",
+    "advanced_topics": "Production considerations and optimization",
+    "conclusion": "Key takeaways and best practices"
+  },
+  
+  "research_areas": {
+    "code_exploration": [
+      "LangChain GitHub repository",
+      "Core abstractions (Runnable, Chain, Agent)",
+      "LCEL implementation details",
+      "Callback system architecture"
+    ],
+    "practical_patterns": [
+      "Common production use cases",
+      "Performance bottlenecks",
+      "Debugging strategies",
+      "Testing approaches"
+    ]
+  },
+  
+  "deliverable": {
+    "format": "short to mid technical post (400-1000 words)",
+    "code_examples": "Multiple working code snippets with explanations",
+    "diagrams": "Architecture and flow diagrams where helpful",
+    "style": "Similar to 'How VACUUM Works in PostgreSQL' - deep, technical, enlightening"
+  }
+}

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+.venv/*
+.venv
+
+# Environment variables
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Output files
+output_*.json
+ideas_*.json
+tx-mvp-*.json
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
